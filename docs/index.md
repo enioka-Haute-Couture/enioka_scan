@@ -30,7 +30,7 @@ quickstart
 dependencies
 guides/index
 api/index
-enioka-scan-compat-package
+compat/index
 develop
 :::
 

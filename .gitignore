@@ -23,3 +23,5 @@ npm_integration_frameworks/reactnative/lib
 **/node_modules
 **/.yarn/cache
 **/.yarn/install-state.gz
+
+**/.venv
